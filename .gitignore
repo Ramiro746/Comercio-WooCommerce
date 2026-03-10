@@ -15,7 +15,6 @@ wp-activate.php
 wp-blog-header.php
 wp-comments-post.php
 wp-config-sample.php
-wp-content/
 wp-cron.php
 wp-links-opml.php
 wp-load.php
