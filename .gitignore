@@ -1,0 +1,27 @@
+# WordPress core
+wp-admin/
+wp-includes/
+
+wp-config.php
+wp-content/uploads/
+wp-content/cache/
+node_modules/
+.env
+
+.htaccess
+license.txt
+local-xdebuginfo.php
+wp-activate.php
+wp-blog-header.php
+wp-comments-post.php
+wp-config-sample.php
+wp-content/
+wp-cron.php
+wp-links-opml.php
+wp-load.php
+wp-login.php
+wp-mail.php
+wp-settings.php
+wp-signup.php
+wp-trackback.php
+xmlrpc.php
